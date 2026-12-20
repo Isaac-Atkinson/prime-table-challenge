@@ -5,11 +5,14 @@ function generatePrimes(n){
 
     let curr = 3;
 
+    // Loop until n primes found
     while (primes.length < n) {
         const sqroot = Math.sqrt(curr)
 
         let is_prime = true;
 
+        // For each prime already discoverd, check if the current
+        // number is divisible by it up to the square root of the number.
         for(let i = 0; i < primes.length; i++){
 
             if(primes[i] > sqroot){
