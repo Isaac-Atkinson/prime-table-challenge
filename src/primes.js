@@ -1,4 +1,5 @@
 // Generates the first n prime numbers
+// Returns an array of the first n prime numbers
 function generatePrimes(n){
 
     const primes = [2]

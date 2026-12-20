@@ -42,6 +42,4 @@ test("The correct primes returned when n = 100", () => {
 
     assert.equal(result[99], hundreth);
     assert.equal(result.length, 100);
-
-    
 });
