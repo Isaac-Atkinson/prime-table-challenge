@@ -6,16 +6,17 @@ function generatePrimes(n){
 
     let curr = 3;
 
-    // Loop until n primes found
+    // Loop through each number and check if it is prime until n primes found.
     while (primes.length < n) {
         const sqroot = Math.sqrt(curr)
 
         let is_prime = true;
 
         // For each prime already discoverd, check if the current
-        // number is divisible by it up to the square root of the number.
+        // number is divisible by that prime.
         for(let i = 0; i < primes.length; i++){
 
+            // Ignore primes larger than the square root of the current number
             if(primes[i] > sqroot){
                 break;
             }
